@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Hot News Radar 快照订阅</title>
+<link>https://leilaomi.github.io/hot-news-radar/</link>
+<atom:link href="https://leilaomi.github.io/hot-news-radar/reports/feed.xml" rel="self" type="application/rss+xml"/>
+<description>每日新闻雷达快照更新通知</description>
+<language>zh-CN</language>
+<lastBuildDate>Sun, 06 Dec 2026 06:55:00 +0800</lastBuildDate>
+<item>
+<title>2026-12-06 热点雷达 · 2 个时段快照</title>
+<link>https://leilaomi.github.io/hot-news-radar/reports/2026-12-06/06-55.html</link>
+<guid isPermaLink="false">2026-12-06</guid>
+<pubDate>Sun, 06 Dec 2026 06:55:00 +0800</pubDate>
+<description>2026-12-06 共 2 次抓取，覆盖全天热点变化。首次 00:42，末次 06:55。</description>
+</item>
+<item>
+<title>2026-12-05 热点雷达 · 3 个时段快照</title>
+<link>https://leilaomi.github.io/hot-news-radar/reports/2026-12-05/15-55.html</link>
+<guid isPermaLink="false">2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 15:55:00 +0800</pubDate>
+<description>2026-12-05 共 3 次抓取，覆盖全天热点变化。首次 01:44，末次 15:55。</description>
+</item>
+<item>
+<title>2026-12-04 热点雷达 · 2 个时段快照</title>
+<link>https://leilaomi.github.io/hot-news-radar/reports/2026-12-04/17-03.html</link>
+<guid isPermaLink="false">2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 17:03:00 +0800</pubDate>
+<description>2026-12-04 共 2 次抓取，覆盖全天热点变化。首次 00:39，末次 17:03。</description>
+</item>
+<item>
+<title>2026-12-02 热点雷达 · 2 个时段快照</title>
+<link>https://leilaomi.github.io/hot-news-radar/reports/2026-12-02/22-09.html</link>
+<guid isPermaLink="false">2026-12-02</guid>
+<pubDate>Wed, 02 Dec 2026 22:09:00 +0800</pubDate>
+<description>2026-12-02 共 2 次抓取，覆盖全天热点变化。首次 00:37，末次 22:09。</description>
+</item>
+<item>
+<title>2026-12-01 热点雷达 · 1 个时段快照</title>
+<link>https://leilaomi.github.io/hot-news-radar/reports/2026-12-01/08-24.html</link>
+<guid isPermaLink="false">2026-12-01</guid>
+<pubDate>Tue, 01 Dec 2026 08:24:00 +0800</pubDate>
+<description>2026-12-01 共 1 次抓取，覆盖全天热点变化。首次 08:24，末次 08:24。</description>
+</item>
+<item>
+<title>2026-11-30 热点雷达 · 3 个时段快照</title>
+<link>https://leilaomi.github.io/hot-news-radar/reports/2026-11-30/19-43.html</link>
+<guid isPermaLink="false">2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 19:43:00 +0800</pubDate>
+<description>2026-11-30 共 3 次抓取，覆盖全天热点变化。首次 04:52，末次 19:43。</description>
+</item>
+<item>
+<title>2026-11-29 热点雷达 · 4 个时段快照</title>
+<link>https://leilaomi.github.io/hot-news-radar/reports/2026-11-29/20-32.html</link>
+<guid isPermaLink="false">2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 20:32:00 +0800</pubDate>
+<description>2026-11-29 共 4 次抓取，覆盖全天热点变化。首次 01:48，末次 20:32。</description>
+</item>
+</channel></rss>
