@@ -1,0 +1,66 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Hot News Radar 快照订阅",
+  "home_page_url": "https://leilaomi.github.io/hot-news-radar/",
+  "feed_url": "https://leilaomi.github.io/hot-news-radar/reports/feed.json",
+  "description": "每日新闻雷达快照更新通知",
+  "language": "zh-CN",
+  "items": [
+    {
+      "id": "2027-01-02",
+      "url": "https://leilaomi.github.io/hot-news-radar/reports/2027-01-02/17-52.html",
+      "title": "2027-01-02 热点雷达 · 4 个时段快照",
+      "content_text": "2027-01-02 共 4 次抓取，覆盖全天热点变化。首次 01:03，末次 17:52。",
+      "date_published": "2027-01-02T01:03:00+08:00",
+      "date_modified": "2027-01-02T17:52:00+08:00"
+    },
+    {
+      "id": "2027-01-01",
+      "url": "https://leilaomi.github.io/hot-news-radar/reports/2027-01-01/16-59.html",
+      "title": "2027-01-01 热点雷达 · 3 个时段快照",
+      "content_text": "2027-01-01 共 3 次抓取，覆盖全天热点变化。首次 05:09，末次 16:59。",
+      "date_published": "2027-01-01T05:09:00+08:00",
+      "date_modified": "2027-01-01T16:59:00+08:00"
+    },
+    {
+      "id": "2026-12-31",
+      "url": "https://leilaomi.github.io/hot-news-radar/reports/2026-12-31/22-55.html",
+      "title": "2026-12-31 热点雷达 · 4 个时段快照",
+      "content_text": "2026-12-31 共 4 次抓取，覆盖全天热点变化。首次 02:45，末次 22:55。",
+      "date_published": "2026-12-31T02:45:00+08:00",
+      "date_modified": "2026-12-31T22:55:00+08:00"
+    },
+    {
+      "id": "2026-12-30",
+      "url": "https://leilaomi.github.io/hot-news-radar/reports/2026-12-30/19-27.html",
+      "title": "2026-12-30 热点雷达 · 4 个时段快照",
+      "content_text": "2026-12-30 共 4 次抓取，覆盖全天热点变化。首次 02:32，末次 19:27。",
+      "date_published": "2026-12-30T02:32:00+08:00",
+      "date_modified": "2026-12-30T19:27:00+08:00"
+    },
+    {
+      "id": "2026-12-29",
+      "url": "https://leilaomi.github.io/hot-news-radar/reports/2026-12-29/19-00.html",
+      "title": "2026-12-29 热点雷达 · 3 个时段快照",
+      "content_text": "2026-12-29 共 3 次抓取，覆盖全天热点变化。首次 04:27，末次 19:00。",
+      "date_published": "2026-12-29T04:27:00+08:00",
+      "date_modified": "2026-12-29T19:00:00+08:00"
+    },
+    {
+      "id": "2026-12-28",
+      "url": "https://leilaomi.github.io/hot-news-radar/reports/2026-12-28/17-51.html",
+      "title": "2026-12-28 热点雷达 · 4 个时段快照",
+      "content_text": "2026-12-28 共 4 次抓取，覆盖全天热点变化。首次 02:07，末次 17:51。",
+      "date_published": "2026-12-28T02:07:00+08:00",
+      "date_modified": "2026-12-28T17:51:00+08:00"
+    },
+    {
+      "id": "2026-12-27",
+      "url": "https://leilaomi.github.io/hot-news-radar/reports/2026-12-27/20-15.html",
+      "title": "2026-12-27 热点雷达 · 5 个时段快照",
+      "content_text": "2026-12-27 共 5 次抓取，覆盖全天热点变化。首次 01:21，末次 20:15。",
+      "date_published": "2026-12-27T01:21:00+08:00",
+      "date_modified": "2026-12-27T20:15:00+08:00"
+    }
+  ]
+}
